@@ -1,6 +1,7 @@
 ### [Home](https://github.com/codestates/pictureStory/wiki)
 
-### [규칙](https://github.com/hwarang98/LoLog/wiki/%EA%B7%9C%EC%B9%99#pr-%EA%B7%9C%EC%B9%99)
+### [Rule]
+  - [규칙](https://github.com/hwarang98/LoLog/wiki/%EA%B7%9C%EC%B9%99#pr-%EA%B7%9C%EC%B9%99)
 
 ## Plan
    - [Requirements](https://github.com/codestates/pictureStory/wiki/Requirements)
