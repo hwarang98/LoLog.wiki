@@ -2,7 +2,7 @@
 
  - Team
    - [Team Introduction](https://github.com/codestates/pictureStory/wiki/Team-Introduction)
-   - [규칙](https://github.com/codestates/pictureStory/wiki/Team-Rules)
+   - [규칙](https://github.com/hwarang98/LoLog/wiki/%EA%B7%9C%EC%B9%99#pr-%EA%B7%9C%EC%B9%99)
 
  - Plan
    - [Requirements](https://github.com/codestates/pictureStory/wiki/Requirements)
